@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ermiyas - Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+    <div class="hero" id="home">
+        <nav>
+            <h2 class="logo">ERMI<span>YAS.</span></h2>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#service">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+
+        <div class="content">
+            <h1>I'm <span>Ermiyas Lakew</span></h1>
+            <h2>A Web Developer </h2>
+            
+            <a href="#contact" class="hero-cta-btn">Let's Talk</a>
+            
+        </div>
+    </div>
+
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About Me</h2>
+                <h5>Web Developer</h5>
+                <p>Hello! I'm Ermiyas, a third years computer science and a passionate web developer with an experience creating dynamic and responsive websites. I specialize in front-end development with expertise in HTML, CSS and JavaScript</p>
+                
+                <a href="#contact" class="about-link-btn">Let's Talk</a>
+            </div>
+            <div class="about-image">
+                <div class="home-img">
+                    <div class="img-box">
+                        <div class="img-item">
+                            <img src="image.png" alt="Ermiyas Profile Picture">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="service" id="service">
+        <div class="title">
+            <h2>Our Services</h2>
+        </div>
+        <div class="box">
+            <div class="card">
+                <i class="fas fa-code"></i>
+                <h5>Web Development</h5>
+                <div class="pra">
+                    <p>I create responsive, modern websites using the latest technologies. From simple landing pages to complex web applications, I deliver high-quality solutions tailored to your needs.</p>
+                    
+                </div>
+            </div>
+            <div class="card">
+                <i class="fas fa-mobile-alt"></i>
+                <h5>Responsive Design</h5>
+                <div class="pra">
+                    <p>I ensure your website looks great on all devices. With mobile-first approach, I create websites that provide optimal viewing experience across various screen sizes.</p>
+        
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="service" id="projects">
+        <div class="title">
+            <h2>My Previous Projects</h2>
+
+        </div>
+        <div class="box">
+            <div class="card">
+                <i class="fas fa-car"></i> 
+                <h5>Vehicles Rental System</h5>
+                <div class="pra">
+                    <p>I Developed a full-featured vehicle rental system with java script.</p>
+                    
+                </div>
+            </div>
+    
+            <div class="card">
+                <i class="fas fa-tasks"></i>
+                <h5>Task Management App</h5>
+                <div class="pra">
+                    <p>I Built a productivity application for task management with drag-and-drop functionality and progress tracking.</p>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="contact-me" id="contact">
+        <p>Let Me Get You A Beautiful Website.</p>
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+            <p>
+                <a class="button-two" href="tel:+251931808693">
+                    <i class="fas fa-phone"></i> Call Us
+                </a>
+            </p>
+
+            <p>
+                <a class="button-two" href="https://t.me/Ermi_1997" target="_blank">
+                    <i class="fab fa-telegram"></i> Contact via Telegram
+                </a>
+            </p>
+
+            <p>
+                <a class="button-two" href="mailto:ermiyaslakew68@gmail.com">
+                    <i class="fas fa-envelope"></i> Email Me
+                </a>
+                
+            </p>
+        </div>
+    </div>
+
+    
+    <footer>
+        <p>Ermiyas</p>
+        <p>For more HTML, CSS, and coding projects - please click on the link above:</p>
+        <div class="social">
+            <a href="https://t.me/Ermi_1997" target="_blank"><i class="fab fa-telegram"></i></a>
+            <a href="mailto:ermiyaslakew68@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p class="copyright">© 2025 Ermiyas. All Rights Reserved.</p>
+    </footer>
+
+    <script >
+    const menuBtn = document.querySelector('.menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        const navItems = document.querySelectorAll('.nav-links li a');
+
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuBtn.querySelector('i').classList.toggle('fa-times');
+            menuBtn.querySelector('i').classList.toggle('fa-bars');
+        });
+
+       
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuBtn.querySelector('i').classList.remove('fa-times');
+                menuBtn.querySelector('i').classList.add('fa-bars');
+            });
+        });
+
+        
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            const scrollThreshold = 50; 
+            
+            if (window.scrollY > scrollThreshold) {
+
+
+nav.style.padding = '15px 8%';
+                nav.style.background = 'rgba(31, 36, 45, 0.95)';
+            } else {
+                nav.style.padding = '25px 8%';
+                nav.style.background = 'rgba(31, 36, 45, 0.9)';
+            }
+        });
+
+       
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href').startsWith('#')) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+            
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+
+        window.addEventListener('scroll', function() {
+            let current = '';
+            const sections = document.querySelectorAll('section, .service, .contact-me, .hero');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 80; 
+                
+                if (pageYOffset >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navItems.forEach(item => {
+                item.classList.remove('active');
+                const itemId = item.getAttribute('href').substring(1);
+                if (itemId === current || (itemId === 'home' && current === 'home')) {
+                    item.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
